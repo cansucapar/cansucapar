@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Cansu 👋
 
-<!--
-**cansucapar/cansucapar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎨 Interested in anime art and character design  
+🎮 Learning 2D game development with GameMaker  
+✨ Exploring pixel art, animation and game assets
 
-Here are some ideas to get you started:
+## Currently Learning
+- GameMaker
+- Sprite animation
+- Basic game design
+- Pixel art
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Anime
+- Character design
+- Indie games
+- Game art
+
+Thanks for visiting my profile 🌸
